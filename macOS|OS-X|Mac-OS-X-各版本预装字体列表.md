@@ -14,6 +14,7 @@
 * 10.11 El Capitan:
 * 10.12 Sierra: <https://support.apple.com/en-us/HT206872>
 * 10.13 High Sierra: <https://support.apple.com/en-us/HT207962>
+* 10.14 Mojave: <https://support.apple.com/en-us/HT208968>
 
 ## 第三方
 
