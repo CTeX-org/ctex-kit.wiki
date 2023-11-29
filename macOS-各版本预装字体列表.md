@@ -1,5 +1,9 @@
 ## Apple 官网
 
+* 14 Sonoma: https://support.apple.com/en-us/HT213773
+* 13 Ventura: https://support.apple.com/en-us/103197
+* 12 Monterey: https://support.apple.com/en-us/103203
+* 11 Big Sur:
 * 10.15 Catalina: <https://support.apple.com/en-us/HT210192>
 * 10.14 Mojave: <https://support.apple.com/en-us/HT208968>
 * 10.13 High Sierra: <https://support.apple.com/en-us/HT207962>
