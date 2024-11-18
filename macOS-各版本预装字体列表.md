@@ -1,8 +1,12 @@
 ## Apple 官网
 
-* 14 Sonoma: https://support.apple.com/en-us/HT213773
+* 15 Sequoia: https://support.apple.com/en-us/120414
+* 14 Sonoma: https://support.apple.com/en-us/108939
 * 13 Ventura: https://support.apple.com/en-us/103197
 * 12 Monterey: https://support.apple.com/en-us/103203
+
+<details><summary>更早版本</summary>
+
 * 11 Big Sur:
 * 10.15 Catalina: <https://support.apple.com/en-us/HT210192>
 * 10.14 Mojave: <https://support.apple.com/en-us/HT208968>
@@ -20,6 +24,8 @@
 * 10.2 Jaguar:
 * 10.1 Puma:
 * 10.0 Cheetah:
+
+</details>
 
 ## 第三方
 
